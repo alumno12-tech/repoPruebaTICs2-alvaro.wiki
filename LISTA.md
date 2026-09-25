@@ -1,7 +1,7 @@
 Pasos para hacer la practica:
 - crear cuenta en github y unirla a visual studio code
 - crear un repositorio en github
-- editar el archivo readme para que explicar para que es el repositorio
+- editar el archivo readme para explicar para que es el repositorio
 - clonar el repositorio en github
 - crear un archivo nuevo en visual studio code dentro de nuestro repositorio
 - crar un commit local para guardar estos cambios
