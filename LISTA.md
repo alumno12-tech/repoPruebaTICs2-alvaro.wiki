@@ -1,4 +1,4 @@
-Pasos para hacerla practica:
+Pasos para hacer la practica:
 - crear cuenta en github y unirla a visual studio code
 - crear un repositorio en github
 - editar el archivo readme para que explicar para que es el repositorio
