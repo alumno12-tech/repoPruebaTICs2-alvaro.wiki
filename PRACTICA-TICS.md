@@ -1,0 +1,1 @@
+Bienvenidos al proyecto de tics de Álvaro Cristobo Traba, este repositorio sirve para aprender a usar GitHub y Visual Studio Code. [[text](url)](https://kinsta.com/es/blog/que-es-github/)[![alt](url)](https://ingenieriadesoftware.es/wp-content/uploads/2017/11/GitHub-ES-imageonly.png)
